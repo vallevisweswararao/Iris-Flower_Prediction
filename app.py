@@ -20,13 +20,13 @@ def fun3():
     a = [float(i) for i in request.form.values()]#'12'->12.0
     f = np.array([a]) # np.array([12.0]) ->2D
     if reg.predict(f)[0] == 0:
-        return render_template('index.html', prediction_text='Flower was setosa')
+        return render_template('index.html', prediction_text='Iris setosa')
 
     elif reg.predict(f)[0] == 1:
-        return render_template('index.html', prediction_text='Flower was vericolor')
+        return render_template('index.html', prediction_text='Iris vericolor')
 
     else:
-        return render_template('index.html', prediction_text='Flower was verginica')
+        return render_template('index.html', prediction_text='Iris verginica')
 
 
 if __name__ == '__main__':
